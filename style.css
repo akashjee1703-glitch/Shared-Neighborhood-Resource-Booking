@@ -1,0 +1,252 @@
+/* Basic settings for the whole page */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #1e3a8a;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Common section style */
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* Welcome area */
+.welcome {
+    max-width: 100%;
+    background-color: #dbeafe;
+    text-align: center;
+}
+
+.welcome h1 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+/* Buttons used on the page */
+.btn {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #2b4fb5;
+}
+
+.small-btn {
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.approve {
+    background-color: green;
+}
+
+.reject {
+    background-color: #c0392b;
+}
+
+.cancel {
+    background-color: #777777;
+}
+
+/* Resource cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #f0f7ff;
+    border: 1px solid #93c5fd;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.card h3 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.card p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.not-available {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* Booking form */
+.form-box {
+    max-width: 450px;
+    background-color: #f0f7ff;
+    border: 1px solid #93c5fd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+}
+
+.form-box .btn {
+    margin-top: 15px;
+}
+
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: #c0392b;
+}
+
+/* Tables for user and admin bookings */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 8px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f7ff;
+}
+
+.status-Pending {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+.status-Approved {
+    color: green;
+    font-weight: bold;
+}
+
+.status-Rejected {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.status-Cancelled {
+    color: #777777;
+    font-weight: bold;
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .nav-links li {
+        margin: 5px 8px;
+    }
+}
